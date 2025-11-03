@@ -1,0 +1,12 @@
+name: ClanTag
+main: io.nexiii.ctp.ClanTagPlugin
+version: 1.0
+api-version: 1.21
+author: Nexiii
+description: Einfaches Clan-Tag Plugin für Paper/Spigot 1.21.10
+
+commands:
+  clan:
+    description: Verwalte deinen Clan-Tag
+    usage: /clan <set|color|clear>
+    aliases: [ct]
